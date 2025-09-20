@@ -1,0 +1,49 @@
+# Python
+# ========================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+# C extensions
+*.so
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+*.egg-info/
+.installed.egg-info/
+# Installer logs
+pip-log.txt
+pip-delete-this-file.txt
+# Unit test / coverage reports
+.pytest_cache/
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+# Virtual environment
+.env/
+venv/
+env/
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+# OS and misc
+.DS_Store
+.ipynb_checkpoints
+# Jupyter Notebook specific
+.ipynb_checkpoints/
+# Data files
+*.csv
+*.xls
+*.xlsx
+*.parquet
+*.json
+# Database files
+*.db
+# Log files
+*.log
